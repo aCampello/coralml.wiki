@@ -6,7 +6,14 @@ Connect to cluster
 sft ssh raplab-hackaton
 ```
 
-Grab a node
+Grab a node (small):
+```bash
+srun --ntasks=5 --nodes=1 --cpus-per-task=2 \
+     --partition=batch --time=4:00:00 --gres=gpu:1 \
+     --pty /bin/bash
+```
+
+Grab a node (full)
 ```bash
 srun --ntasks=40 --nodes=1 --cpus-per-task=2 \
      --partition=batch --time=4:00:00 --gres=gpu:8 \
