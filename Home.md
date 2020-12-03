@@ -20,6 +20,11 @@ srun --ntasks=40 --nodes=1 --cpus-per-task=2 \
      --pty /bin/bash
 ```
 
+Entrypoint
+```bash
+. /img/entrypoint.sh
+```
+
 For Jupyter:
 ```bash
 unset XDG_RUNTIME_DIR
