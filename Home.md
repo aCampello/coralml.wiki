@@ -25,6 +25,14 @@ Entrypoint
 . /img/entrypoint.sh
 ```
 
+To run training
+
+```bash
+time singularity exec --nv --pwd /home/noaa_imageclefcoral/coralml coralml_cuda-10.1.sif python3 -m coralml --data_folder_path data --instructions data/instructions.json
+```
+
+To run
+
 For Jupyter:
 ```bash
 unset XDG_RUNTIME_DIR
